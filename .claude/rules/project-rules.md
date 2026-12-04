@@ -2,7 +2,7 @@
 
 Rules for this project only. They add to, or override, the shared rules from the Cartographer plugin (`DESIGN.md` and the shared skills). Claude Code loads this file automatically because it sits in `.claude/rules/`.
 
-Cartographer plugin: 0.28.1 (the version this project last took in; the setup-project skill sets it, and the version check compares it at the start of each session)
+Cartographer plugin: 0.39.0 (the version this project last took in; the setup-project skill sets it, and the version check compares it at the start of each session)
 
 Keep each rule to one line, with the reason after a colon. Tag each one so the weekly review can sort it.
 
@@ -17,9 +17,9 @@ Rules the shared base does not cover.
 - [design] No blur or backdrop-filter anywhere: a device trace showed it costing the GPU on every frame while panning.
 - [design] Anything that changes every frame (camera, overview outline, open tab) is written straight to the page, not through React state: re-rendering the cards makes dragging choppy.
 - [design] Keep the About card's credit to Mateusz Karmalski's "F1 Results Tracker" Tableau visualisation unchanged: it is the original design inspiration.
-- [workflow] Keep the old carousel working at `/carousel`: the weekly capture photographs the cards there.
-- [deploy] Leave `scripts/vercel-ignore-build.sh` skipping data-only and preview image-only deploys: each deploy stores about 48 MB of card images.
-- [workflow] Raise the version in `package.json` in every pull request that changes the site (fix: last number, feature: middle, redesign: first): the About card shows it, and the Check version workflow fails without it.
+- [workflow] Keep the carousel working at its own address, `/carousel`, whichever view a visitor picked: the weekly capture photographs the cards there.
+- [deploy] Leave `scripts/vercel-ignore-build.sh` skipping data-only and preview image-only deploys: each deploy stores about 71 MB of card images.
+- [workflow] Adds detail to the shared version rule: raise `version` in `package.json` with `npm version patch|minor|major --no-git-tag-version`; `npm run check:version` and the Check version workflow fail without it, and `data/`, `public/card-snapshots/`, `docs/`, `.github/`, `.claude/`, `scripts/`, and Markdown files are exempt: the About card shows the version.
 - [workflow] Update the README in the same pull request when a page, card, or workflow changes: the README is the site's full description.
 - [workflow] Update `docs/design-system.md` and the About card in the same pull request as a change they describe: the About card tells visitors how the site works, and the design system names every part.
 

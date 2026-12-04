@@ -94,7 +94,7 @@ Every pull request that changes the site raises the version in `package.json`, w
 
 ## Deploy
 
-The site is hosted on Vercel (project `grid-walk`). Merging a pull request into `main` deploys it to production; each pull request gets a preview first. Vercel skips deployments for commits that change only season data, and previews for commits that change only card pictures (`scripts/vercel-ignore-build.sh`), because every deployment stores its own copy of the pictures.
+The site is hosted on Vercel (project `grid-walk`). Merging a pull request into `main` deploys it to production; each pull request gets a preview first. Vercel skips deployments when everything since its last deployment of that branch is season data, and previews when it is only card pictures (`scripts/vercel-ignore-build.sh`), because every deployment stores its own copy of the pictures. When it cannot tell what changed, it builds.
 
 ## Where things live
 

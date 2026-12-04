@@ -1,5 +1,7 @@
 # Grid Walk design system
 
+Made from: 2026-11-24, commit 57bbbc9
+
 Fifth edition, 2026-11-24. The living copy of the design-system doc; update it with every change that touches an island, pill, card, token, or rule. The original Claude Doc (with the anatomy diagram of the carousel) is at https://claude.ai/artifact/7GVBYKg68jq7hGS6Yxh6TB.
 
 ## Why this exists
