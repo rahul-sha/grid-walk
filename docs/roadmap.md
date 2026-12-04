@@ -5,7 +5,7 @@
 ## Now
 Being built this week or next. At most three items.
 Name the work, not the state of its pull request: the pull request that finishes an item moves it to Done recently, with the date.
-- (Question for Rahul: what comes next? Candidates from the bug list: open on the newest season with pictures before 1 January 2027, and quick card tabs on laptops and tablets.)
+- Open on the newest season that has pictures: from 1st Jan 2027 the site would otherwise open on an empty 2027 season, with every card saying "images are not ready yet" until the first race in March. Must ship before 1st Jan 2027.
 
 ## Next
 Agreed and waiting for a slot.
