@@ -47,6 +47,7 @@ Grid Walk is Rahul's personal Formula 1 stats site: every card of a season (resu
 - Cards are baked pictures, not live: heavy charts made panning choppy. Latest Race and About are the only live cards.
 - No blur anywhere: it cost the GPU on every frame.
 - Season data is snapshot-first; the live API is only a fallback.
+- `.npmrc` keeps `min-release-age=7`: npm skips package releases under a week old (needs npm 11.10 or newer; older npm ignores it). For an urgent security fix, install that one package by name with `--min-release-age=0`.
 - Vercel skips data-only deploys and image-only previews: each deploy stores about 71 MB of pictures.
 - The carousel also stays at its own address, `/carousel`: the weekly capture photographs the cards there.
 - The About card's credit to Mateusz Karmalski's "F1 Results Tracker" Tableau visualisation stays unchanged.

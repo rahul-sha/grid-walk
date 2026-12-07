@@ -2,7 +2,7 @@
 
 Rules for this project only. They add to, or override, the shared rules from the Cartographer plugin (`DESIGN.md` and the shared skills). Claude Code loads this file automatically because it sits in `.claude/rules/`.
 
-Cartographer plugin: 0.39.0 (the version this project last took in; the setup-project skill sets it, and the version check compares it at the start of each session)
+Cartographer plugin: 0.46.0 (the version this project last took in; the setup-project skill sets it, and the version check compares it at the start of each session)
 
 Keep each rule to one line, with the reason after a colon. Tag each one so the weekly review can sort it.
 
@@ -15,7 +15,6 @@ Rules the shared base does not cover.
 - [design] Take every colour, including heatmap shades, from the theme variables in `src/app/globals.css`: all four palettes, light and dark, must keep working.
 - [design] Build new UI from the island, pill, and card parts in `src/components/ui/` and `src/styles/ui.css`, and update `docs/design-system.md` in the same pull request: keeps one name and one style per part.
 - [design] No blur or backdrop-filter anywhere: a device trace showed it costing the GPU on every frame while panning.
-- [design] Anything that changes every frame (camera, overview outline, open tab) is written straight to the page, not through React state: re-rendering the cards makes dragging choppy.
 - [design] Keep the About card's credit to Mateusz Karmalski's "F1 Results Tracker" Tableau visualisation unchanged: it is the original design inspiration.
 - [workflow] Keep the carousel working at its own address, `/carousel`, whichever view a visitor picked: the weekly capture photographs the cards there.
 - [deploy] Leave `scripts/vercel-ignore-build.sh` skipping data-only and preview image-only deploys: each deploy stores about 71 MB of card images.
